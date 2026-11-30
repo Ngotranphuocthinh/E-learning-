@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "NotiHub Flutter (Chrome)", "type": "dart", "request": "launch", "program": "lib/main.dart", "args": ["-d", "chrome"] },
+    { "name": "NotiHub Flutter (thiết bị đang chọn)", "type": "dart", "request": "launch", "program": "lib/main.dart" },
+    { "name": "NotiHub server (Node.js)", "type": "node", "request": "launch", "program": "${workspaceFolder}/server/server.js", "console": "integratedTerminal" }
+  ]
+}

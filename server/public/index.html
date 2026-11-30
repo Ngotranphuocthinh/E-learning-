@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotiHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <div class="brand"><div class="logo">N</div>NotiHub</div>
+      <nav id="nav"></nav>
+      <div class="who"><b id="meName">Thiết bị</b><span id="meGroup"></span></div>
+    </aside>
+    <main>
+      <div class="head">
+        <h1 id="title">Hộp thư</h1>
+        <span class="pill" id="conn"><i></i><span id="connT">Đang kết nối…</span></span>
+        <span class="pill" id="online">0 thiết bị trực tuyến</span>
+      </div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"><div class="av" id="tAv">P</div><div class="b"><b id="tT"></b><span id="tB"></span></div></div>
+  <div class="flash" id="flash"></div>
+  <div class="detail" id="detail"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

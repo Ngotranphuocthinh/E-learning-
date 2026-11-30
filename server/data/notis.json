@@ -1,0 +1,157 @@
+[
+  {
+    "id": "mwz5lyocdbc1f9",
+    "ch": "Email",
+    "title": "Thông báo nghỉ học",
+    "body": "Nghỉ học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại XW32",
+    "at": 1795794383820,
+    "sendAt": 1795794383820,
+    "sentAt": 1795794383823,
+    "targets": [
+      "flutter-wbgscrcz"
+    ],
+    "rec": {
+      "flutter-wbgscrcz": "got"
+    }
+  },
+  {
+    "id": "mwz5lyoa8d2938",
+    "ch": "SMS",
+    "title": "Thông báo nghỉ học",
+    "body": "Nghỉ học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại XW32",
+    "at": 1795794383818,
+    "sendAt": 1795794383818,
+    "sentAt": 1795794383819,
+    "targets": [
+      "flutter-wbgscrcz"
+    ],
+    "rec": {
+      "flutter-wbgscrcz": "got"
+    }
+  },
+  {
+    "id": "mwz5lynwb85f99",
+    "ch": "Push",
+    "title": "Thông báo nghỉ học",
+    "body": "Nghỉ học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại XW32",
+    "at": 1795794383804,
+    "sendAt": 1795794383804,
+    "sentAt": 1795794383815,
+    "targets": [
+      "flutter-wbgscrcz"
+    ],
+    "rec": {
+      "flutter-wbgscrcz": "got"
+    }
+  },
+  {
+    "id": "mwz5c878861f49",
+    "ch": "SMS",
+    "title": "Học",
+    "body": "Học mái",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại XW32",
+    "at": 1795793929604,
+    "sendAt": 1795793929604,
+    "sentAt": 1795793929614,
+    "targets": [
+      "flutter-wbgscrcz"
+    ],
+    "rec": {
+      "flutter-wbgscrcz": "got"
+    }
+  },
+  {
+    "id": "mwz5c86e0a60d2",
+    "ch": "Push",
+    "title": "Học",
+    "body": "Học mái",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại XW32",
+    "at": 1795793929574,
+    "sendAt": 1795793929574,
+    "sentAt": 1795793929588,
+    "targets": [
+      "flutter-wbgscrcz"
+    ],
+    "rec": {
+      "flutter-wbgscrcz": "got"
+    }
+  },
+  {
+    "id": "mwz3w6apacb751",
+    "ch": "Email",
+    "title": "Học",
+    "body": "học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại U98F",
+    "at": 1795791501025,
+    "sendAt": 1795791501025,
+    "sentAt": 1795791501028,
+    "targets": [
+      "dev-sns1rg65",
+      "flutter-jr5funl6"
+    ],
+    "rec": {
+      "dev-sns1rg65": "got",
+      "flutter-jr5funl6": "got"
+    }
+  },
+  {
+    "id": "mwz3w6aiebf3e7",
+    "ch": "SMS",
+    "title": "Học",
+    "body": "học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại U98F",
+    "at": 1795791501018,
+    "sendAt": 1795791501018,
+    "sentAt": 1795791501020,
+    "targets": [
+      "dev-sns1rg65",
+      "flutter-jr5funl6"
+    ],
+    "rec": {
+      "dev-sns1rg65": "got",
+      "flutter-jr5funl6": "got"
+    }
+  },
+  {
+    "id": "mwz3w69w46be9a",
+    "ch": "Push",
+    "title": "Học",
+    "body": "học",
+    "aud": "Tất cả thiết bị",
+    "from": "Điện thoại U98F",
+    "at": 1795791500996,
+    "sendAt": 1795791500996,
+    "sentAt": 1795791501009,
+    "targets": [
+      "dev-sns1rg65",
+      "flutter-jr5funl6"
+    ],
+    "rec": {
+      "dev-sns1rg65": "got",
+      "flutter-jr5funl6": "got"
+    }
+  },
+  {
+    "id": "mwz3jhnkdd57b0",
+    "ch": "Push",
+    "title": "powershell -ExecutionPolicy Bypass -File .\\setup.ps1",
+    "body": "powershell -ExecutionPolicy Bypass -File .\\setup.ps1",
+    "aud": "Tất cả thiết bị",
+    "from": "terminal",
+    "at": 1795790909216,
+    "sendAt": 1795790909216,
+    "sentAt": 1795790909226,
+    "targets": [],
+    "rec": {}
+  }
+]
